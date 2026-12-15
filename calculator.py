@@ -1,6 +1,6 @@
 try:
     num1 = float(input("Enter first number: "))
-    operator = input("Choose an operator (+, -, *, /): ")
+    operator = input("Choose an operator (+, -, *, /, **): ")
     num2 = float(input("Enter second number: "))
 
     if operator == "+":
@@ -17,6 +17,9 @@ try:
             result = "Error: Cannot divide by zero"
         else:
             result = num1 / num2
+
+    elif operator == "**":
+        result = num1 ** num2
 
     else:
         result = "Invalid operator"
